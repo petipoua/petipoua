@@ -1,7 +1,5 @@
 # petipoua
 
-**soon startuping**
-
 i like to create web apps and TUIs with Python, JS/TS and Rust.
 
 ## what I built
